@@ -22,7 +22,7 @@ jobs:
         
   deploy:
   runs-on: ubuntu-latest 
-    step:
+    steps:
       -name: Deploying the app 
        run: echo "Docker Compose deployed the app"
   
