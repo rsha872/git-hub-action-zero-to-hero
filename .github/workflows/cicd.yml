@@ -20,13 +20,12 @@ jobs:
       - name: Test the container
         run: echo "Testing the container"
         
-  deploy:
-  runs-on: ubuntu-latest 
-    steps:
-      -name: Deploying the app 
-       run: echo "Docker Compose deployed the app"
-  
+ deploy:
+  runs-on: ubuntu-latest
+steps:
+  - name: Deploying the app
+    run: echo "Docker Compose deployed the app"
     runs-on: ubuntu-latest
-    steps:
-      - name: Deploying the app
-        run: echo "Docker compose deployed the app"
+Steps:
+  - name: Deploying the app
+    run: echo "Docker compose deployed the app"
